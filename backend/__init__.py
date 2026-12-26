@@ -1,0 +1,1 @@
+"""GoldenHour AI backend package."""
